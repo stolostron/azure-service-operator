@@ -2,7 +2,7 @@ module github.com/Azure/azure-service-operator/v2
 
 go 1.26.0
 
-toolchain go1.26.11
+toolchain go1.27.5
 
 require (
 	github.com/Azure/ARO-HCP/test/sdk/resourcemanager/redhatopenshifthcp/armredhatopenshifthcp v0.0.0-20251215192205-b81971652ba7
